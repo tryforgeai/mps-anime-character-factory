@@ -1,0 +1,20 @@
+# Weights, third-party envs, datasets and outputs never enter the repo
+models/
+third_party/
+runs/
+out*.png
+.venv/
+dataset/
+dataset_link/
+.DS_Store
+*.log
+*.cover
+__pycache__/
+*.npz
+*.safetensors
+# derived-data leak paths: captions and latents travel with datasets
+**/caption*.txt
+*.png
+*.jpg
+*.jpeg
+*.webp
